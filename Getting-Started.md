@@ -1,8 +1,8 @@
 Under construction...
 
 # Tutorial
-- [Pre-requisites](../pre-requisites)
-- [Creating simple code generation script](../creating-simple-code-generation-script)
+- [Pre-requisites](./pre-requisites)
+- [Creating simple code generation script](./creating-simple-code-generation-script)
 - Troubleshooting code generation errors
 - Debugging code generation files
 - Creating reusable code generation templates
